@@ -23,6 +23,7 @@ package {
 
 cc_library_shared {
     name: "fingerprint.default",
+    stem: "fingerprint.default.stub",
     relative_install_path: "hw",
     proprietary: true,
     srcs: ["fingerprint.c"],
